@@ -36,11 +36,11 @@ Checkout my [dotfiles](https://github.com/franzos/dotfiles) for a glimpse into m
 
 #### From My Blog
 
+- [The cryptography scare: what to change on your own systems](https://gofranz.com/blog/the-cryptography-scare-what-to-change/)
+- [The cryptography scare: what it means for Bitcoin and Ethereum](https://gofranz.com/blog/the-cryptography-scare-bitcoin-and-ethereum/)
+- [The December cryptography scare: what actually happened](https://gofranz.com/blog/the-december-cryptography-scare-what-happened/)
 - [A Doctor Vibe-Coded His Practice Software. Here’s What I Found.](https://gofranz.com/blog/six-months-of-vibe-coding-reviewed/)
 - [Sandboxing Desktop Apps on Guix](https://gofranz.com/blog/sandboxing-desktop-apps-on-guix/)
 - [From a Default Password to Root on Every Box](https://gofranz.com/blog/from-a-default-password-to-root-on-every-box/)
-- [What I Use Sortello For, Two Weeks In](https://gofranz.com/blog/what-i-use-sortello-for/)
-- [Every uncensored GLM-5.3 Flash provider I could find](https://gofranz.com/blog/uncensored-glm-5-3-flash-providers/)
-- [claude.ai on Forgejo, signed in through Forseti](https://gofranz.com/blog/claude-ai-forgejo-via-forseti/)
 
 Continue reading: [gofranz.com/blog](https://gofranz.com/blog/)
