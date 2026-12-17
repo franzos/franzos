@@ -17,6 +17,7 @@ Hi there! I'm [Franz](https://gofranz.com/resume/).
 **Desktop**
 
 <table>
+<tr><td><img src="https://raw.githubusercontent.com/franzos/vitrine/master/assets/com.gofranz.vitrine.svg" width="16" height="16"></td><td><a href="https://github.com/franzos/vitrine">vitrine</a>: Local photo viewer with offline face and place search</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/franzos/jota/master/assets/logo-icon.svg" width="16" height="16"></td><td><a href="https://github.com/franzos/jota">JOTA</a>: IOTA desktop wallet with dApp and Ledger support</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/franzos/envstash/master/assets/logo-icon.svg" width="16" height="16"></td><td><a href="https://github.com/franzos/envstash">envstash</a>: Version control for .env files with diffing, snapshots, and encryption</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/franzos/tku/master/assets/logo-icon.svg" width="16" height="16"></td><td><a href="https://github.com/franzos/tku">tku</a>: Track token usage and costs across AI code assistants</td></tr>
