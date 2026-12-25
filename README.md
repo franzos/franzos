@@ -37,11 +37,11 @@ Checkout my [dotfiles](https://github.com/franzos/dotfiles) for a glimpse into m
 
 #### From My Blog
 
+- [Anyone can build it. Who’s going to maintain it?](https://gofranz.com/blog/anyone-can-build-it-whos-going-to-maintain-it/)
 - [Trust doesn’t travel: KYC and KYB in a borderless world](https://gofranz.com/blog/trust-doesnt-travel-kyc-and-kyb-in-a-borderless-world/)
 - [How AI Providers Will Build Their Monopoly](https://gofranz.com/blog/how-ai-providers-will-build-their-monopoly/)
 - [How I Use LLMs, and Where I Draw the Line](https://gofranz.com/blog/how-i-use-llms-and-where-i-draw-the-line/)
 - [The cryptography scare: where my own apps stand](https://gofranz.com/blog/the-cryptography-scare-where-my-own-apps-stand/)
 - [The cryptography scare: what to change on your own systems](https://gofranz.com/blog/the-cryptography-scare-what-to-change/)
-- [The cryptography scare: what it means for Bitcoin and Ethereum](https://gofranz.com/blog/the-cryptography-scare-bitcoin-and-ethereum/)
 
 Continue reading: [gofranz.com/blog](https://gofranz.com/blog/)
