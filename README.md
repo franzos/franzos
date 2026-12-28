@@ -37,11 +37,11 @@ Checkout my [dotfiles](https://github.com/franzos/dotfiles) for a glimpse into m
 
 #### From My Blog
 
+- [We know who he is. Are we allowed to hire him?](https://gofranz.com/blog/we-know-who-he-is-are-we-allowed-to-hire-him/)
+- [My phone number isn’t mine. Neither is my passport.](https://gofranz.com/blog/my-phone-number-isnt-mine-neither-is-my-passport/)
+- [When WiFi Says Connected and Nothing Gets Through](https://gofranz.com/blog/when-wifi-says-connected-and-nothing-gets-through/)
 - [Anyone can build it. Who’s going to maintain it?](https://gofranz.com/blog/anyone-can-build-it-whos-going-to-maintain-it/)
 - [Trust doesn’t travel: KYC and KYB in a borderless world](https://gofranz.com/blog/trust-doesnt-travel-kyc-and-kyb-in-a-borderless-world/)
 - [How AI Providers Will Build Their Monopoly](https://gofranz.com/blog/how-ai-providers-will-build-their-monopoly/)
-- [How I Use LLMs, and Where I Draw the Line](https://gofranz.com/blog/how-i-use-llms-and-where-i-draw-the-line/)
-- [The cryptography scare: where my own apps stand](https://gofranz.com/blog/the-cryptography-scare-where-my-own-apps-stand/)
-- [The cryptography scare: what to change on your own systems](https://gofranz.com/blog/the-cryptography-scare-what-to-change/)
 
 Continue reading: [gofranz.com/blog](https://gofranz.com/blog/)
